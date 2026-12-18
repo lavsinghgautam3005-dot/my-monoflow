@@ -1,24 +1,13 @@
 {
-  "name": "MONOFLOW // Habit & Expense Studio",
+  "name": "MONOFLOW — Your Life Workspace",
   "short_name": "MONOFLOW",
-  "start_url": "./index.html",
+  "description": "A calm personal workspace for daily planning, tasks, calendar, habits, academics and AI assistance.",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
-  "description": "Minimalist monochrome habit tracker and personal expense studio.",
+  "background_color": "#faf9f6",
+  "theme_color": "#faf9f6",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
